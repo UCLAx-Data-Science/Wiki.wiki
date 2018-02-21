@@ -26,8 +26,10 @@ database_reference = mongo_client.twitter `
 
 2. Assigning users
  
+`
 ​users_reference = database_reference.users
 
+`
 3. Counting the tweets
 
 `
@@ -50,8 +52,8 @@ COUNT = "$count"
 
 `
 ​fav_count_max = pd.DataFrame(list(users_reference.aggregate([
-    {'$group': { "_id" : "$favorites_count" , 'favourites_count' : {'$max': '$favourites_count'} }},
-#     { '$limit' : 100} `
+    {'$group': { "_id" : "$favorites_count" , 'favourites_count' : {'$max': '$favourites_count'} }} `
+
 
 6.Displaying the most favorite count
 
