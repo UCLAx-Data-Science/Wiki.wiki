@@ -36,3 +36,37 @@ for x in geo_list:
     geo_list_clean.append(x)
 geo_df = pd.DataFrame(geo_list_clean)
 ```
+## B.4. Plot as a map.
+This is done by assigning a matrix's cells a geo coordinates delimiters and then  
+mapping the number of tweets coming from these geo coordinates :   
+```
+lat_max = geo_df['lat'].max()
+lat_min = geo_df['lat'].min()
+long_max = geo_df['long'].max()
+long_min = geo_df['long'].min()
+```
+```
+def drawMap(n):
+    MapMatrix = [[0 for x in range(n)] for y in range(n)] 
+    long_bin_width = (long_max - long_min)
+    lat_bin_width = (lat_max - lat_min)
+    bin_width = max(long_bin_width,lat_bin_width )/n
+
+    for i in range(n):
+        lat_low = lat_min + (i) * bin_width
+        lat_high = lat_min + (i+1) * bin_width
+        in_lat_bin = (geo_df['lat']> lat_low) & (geo_df['lat']<= lat_high)
+        for j in range(n):
+            long_high = long_min + (j+1) * bin_width
+            long_low = long_min + j * bin_width
+            in_long_bin = (geo_df['long']> long_low) & (geo_df['long']<= long_high)
+
+            MapMatrix[n-i-1][j] = (in_long_bin & in_lat_bin).sum()
+    
+    plt.imshow(np.log(MapMatrix))
+    plt.colorbar()  
+    plt.show()
+```
+```
+drawMap(20)
+```
