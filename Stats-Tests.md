@@ -23,6 +23,15 @@ This returns a float, which is the p-value for the hypothesis test.
 
 ----------------------------
 
+Chi Squared
+
+
+-----------
+
+PCA
+
+
+--------
 ## Tests For Variance
 varTest
 
@@ -52,3 +61,5 @@ res.ftest
 
 Example output
 The p-value of F-test is p = 0.2331433 which is greater than the significance level 0.05. In conclusion, there is no significant difference between the two variances
+
+
