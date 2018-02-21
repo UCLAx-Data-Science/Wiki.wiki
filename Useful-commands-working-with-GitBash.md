@@ -38,3 +38,7 @@
 
 ```git.ignore``` - does not push certain files to github
 
+```git remote add upstream https://github.com/joshuacook/UCLA_CSX_450_2_2018_W``` - add "upstream" to remote configs
+
+```git remote set-url upstream https://github.com/UCLAx-Data-Science/2018-W-450-2``` - change URL for "upstream" remote config
+
