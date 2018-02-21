@@ -1,5 +1,7 @@
 Welcome to the UCLA_data_science_W_2018 wiki!
 
+### How To Write Math
+
 For rendering math, you can use google's chart api. Here is an example:
 
 ![](http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}})
