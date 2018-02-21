@@ -21,7 +21,7 @@ http://chart.apis.google.com/chart?cht=tx&chl=YOUR-EQUATION-HERE
 e.g.
 
 ```
-http://chart.apis.google.com/chart?cht=tx&chl=\frac{1}{2}
+![](http://chart.apis.google.com/chart?cht=tx&chl=\frac{1}{2})
 ```
 
 ![](http://chart.apis.google.com/chart?cht=tx&chl=\frac{1}{2})
