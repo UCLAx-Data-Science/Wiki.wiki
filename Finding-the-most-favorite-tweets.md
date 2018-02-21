@@ -2,9 +2,10 @@
  
 1. Getting the data from mongo 
 
-`pip install pymongo 
 
-import pandas as pd
+`pip install pymongo `
+ `
+import pandas as pd `
 ​​
 from pymongo import MongoClient
 
