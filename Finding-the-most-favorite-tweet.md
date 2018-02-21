@@ -1,4 +1,4 @@
-## Find the most favorite tweets
+## Find the most favorite tweet
  
 1. Getting the data from mongo 
 
