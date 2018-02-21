@@ -1,4 +1,4 @@
-![](
+![](https://github.com/UCLAx-Data-Science/Wiki/blob/master/CLT.PNG)
 
 Additional resources
 
