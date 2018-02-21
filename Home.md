@@ -6,7 +6,7 @@ Welcome to the UCLA_data_science_W_2018 wiki!
 ### Index
 
 1. [How to add wiki content](add-to-wiki) 
-1. [Data Science Playground](1.-Data-Science-Playground)
+1. [Data Science Playground](Data-Science-Playground)
 2. Types of Data Science Problems  
    - Regression
    - Classification
