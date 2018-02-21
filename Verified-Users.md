@@ -24,7 +24,7 @@ ver_groups = pd.DataFrame(list(users_reference.aggregate([
 ]
 )))
 ```
-```
+
 ||_id|count|
 |---|---|---|
 | 0 |True|57740|
