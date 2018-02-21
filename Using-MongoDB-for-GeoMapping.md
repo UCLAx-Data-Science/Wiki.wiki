@@ -23,6 +23,7 @@ The presentation we developed can be accessed through the link below.  Feel free
 
 
 # B. How to generate the pixel map : 
+Using Python (pymongo client for MongoDB)
 
 ## B.1. Load required packages
 ```
