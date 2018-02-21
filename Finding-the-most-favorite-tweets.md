@@ -45,9 +45,10 @@ COUNT = "$count"`
 
 5.Finding the most favorites counts
 
-`​fav_count_max = pd.DataFrame(list(users_reference.aggregate([
+`​fav_count_max = pd.DataFrame(list(users_reference.aggregate([  {'$group': `
 
-    {'$group': { "_id" : "$favorites_count" , 'favourites_count' : {'$max': '$favourites_count'} }} `
+
+`{ "_id" : "$favorites_count" , 'favourites_count' : {'$max': '$favourites_count'} }} `
 
 
 6.Displaying the most favorite count
