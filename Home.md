@@ -1,5 +1,18 @@
 Welcome to the UCLA_data_science_W_2018 wiki!
 
+
+### How to Make a Table
+
+```
+| header 1 | header 2 | header 3 |
+|:--------:|:--------:|:--------:|
+| blah     | blah     | blah     |
+```
+
+| header 1 | header 2 | header 3 |
+|:--------:|:--------:|:--------:|
+| blah     | blah     | blah     |
+
 ### How To Write Math
 
 <img src="http://i.stack.imgur.com/PMquw.jpg" width="500px">
