@@ -55,4 +55,4 @@ nonverified
 |---|---|
 |False	|1648.264315|
 
-We can see that our Verified users have over 4 times the amount of friends than non-Verified. (But I guess now comes the question of quality vs. quantity).# ## 
+We can see that our Verified users have over 4 times the amount of friends than non-Verified. (But I guess now comes the question of quality vs. quantity). 
