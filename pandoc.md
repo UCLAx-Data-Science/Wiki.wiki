@@ -15,7 +15,7 @@ in a file called `test.md`.
 You can run 
 
 ```
-$ docker run -v `pwd`:/home/jovyan jupyter/datascience-notebook pandas /home/jovyan/test.md -o /home/jovyan/test.pdf
+$ docker run -v `pwd`:/home/jovyan jupyter/datascience-notebook pandoc /home/jovyan/test.md -o /home/jovyan/test.pdf
 ```
 
 And generate a fancy pdf of that markdown file. 
