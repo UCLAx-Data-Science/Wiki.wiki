@@ -17,8 +17,10 @@ Sample output
 >>> from scipy import stats
 >>> np.random.seed(12345678)
 >>> x = stats.norm.rvs(loc=5, scale=3, size=100)
->>> stats.shapiro(x)
-(0.9772805571556091, 0.08144091814756393)
+>>> stats.shapiro(x_array_like)
+output (0.9772805571556091, 0.08144091814756393)
+This returns a float, which is the p-value for the hypothesis test.
+
 
 Stats Vocab
 Note **α** or the significance level is the probability of rejecting the null hypothesis when it is true. For example, a significance level of 0.05 indicates a 5% risk of concluding that a difference exists when there is no actual difference.
