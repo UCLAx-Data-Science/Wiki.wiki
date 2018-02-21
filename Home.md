@@ -18,3 +18,4 @@ Welcome to the UCLA_data_science_W_2018 wiki!
 3. [Python Data Types and R Data Types](Python-Data-Types-and-R-Data-Types)
 4. Python Libraries and R Libraries
 5. Setting Up a Docker File (Twitter Streamer)
+6. [Analyse Tweeter Data](https://github.com/SangeethaThai/CSX_450_3_Presentation/blob/master/User_tweets.ipynb)
