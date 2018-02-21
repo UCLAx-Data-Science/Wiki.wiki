@@ -1,5 +1,3 @@
-**Variance Inflation Factor**<br/>
-
 According to Wikipedia:<br/>
 In statistics, the variance inflation factor (VIF) is the ratio of variance in a model with multiple terms, divided by the variance of a model with one term alone.[1] It quantifies the severity of multicollinearity in an ordinary least squares regression analysis. It provides an index that measures how much the variance (the square of the estimate's standard deviation) of an estimated regression coefficient is increased because of collinearity.<br/>
 
