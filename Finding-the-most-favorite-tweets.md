@@ -4,16 +4,23 @@
 
 
 `pip install pymongo `
+
  `
 import pandas as pd `
 ​​
-from pymongo import MongoClient
+
+`
+from pymongo import MongoClient  `
+
+`
 
 %matplotlib inline `
 
 
 `
 mongo_client = MongoClient('this-mongo.cc', 27016)
+
+
 database_reference = mongo_client.twitter `
 
 
