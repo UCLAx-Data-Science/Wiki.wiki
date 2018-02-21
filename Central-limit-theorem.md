@@ -1,6 +1,6 @@
 Normality underlies many of the inferential techniques that we use in data science.
 
-Consider the random variable $X$. We can take a sample from this population of size $n$ and find the mean of that sample. Let's call this sample mean $x_1$. We can take another sample from this population, also of size $n$, and find the mean of that sample. Let's call this sample mean $x_1$. We can do this over and over until we've calculated the mean of every possible sample of size $n$. If we plotted every sample mean on a histogram, we get another distribution called "the sampling distribution of $\bar{X}$."
+Consider the random variable X. We can take a sample from this population of size $n$ and find the mean of that sample. Let's call this sample mean x_1. We can take another sample from this population, also of size $n$, and find the mean of that sample. Let's call this sample mean x_1. We can do this over and over until we've calculated the mean of every possible sample of size n. If we plotted every sample mean on a histogram, we get another distribution called "the sampling distribution of \bar{X}."
 
 **This distribution, the sampling distribution of $\bar{X}$, is Normally distributed even if the distribution of $X$ is not.** (That is, unless some rare conditions are violated).
 
