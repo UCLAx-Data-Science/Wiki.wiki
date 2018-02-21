@@ -15,6 +15,6 @@ Welcome to the UCLA_data_science_W_2018 wiki!
    - SVM
    - PCA
  
-3. Python Data Types and R Data Types
+3. [Python Data Types and R Data Types](Python-Data-Types-and-R-Data-Types)
 4. Python Libraries and R Libraries
 5. Setting Up a Docker File (Twitter Streamer)
