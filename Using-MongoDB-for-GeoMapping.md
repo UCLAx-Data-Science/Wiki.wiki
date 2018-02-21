@@ -2,11 +2,25 @@ It is possible to use the MongoDB desktop program to filter through the Twitter 
 
 This is important because the samples of tweets are distributed across California, so if we are interested in just those originating in the vicinity of the boundary box, we can get pretty close to them with this tool.
 
+The query used for the California map:
+
+```
+{source: '<a href="http://instagram.com" rel="nofollow">Instagram</a>'}
+```
+
+The query used for the zoom-in on Los Angeles:
+
+```
+{source: '<a href="http://instagram.com" rel="nofollow">Instagram</a>',coordinates: {$geoWithin: { $centerSphere: [ [ -118.4458645416889, 33.853173243813245 ], 0.020228893295032753 ]}}}
+```
+
+You could probably enter the coordinates for the boundary box to zoom in on the precise area.
+
 The presentation we developed can be accessed through the link below.  Feel free to download the PDF for reference.
 
 [Presentation by Nicolas, Asutosh, and Steven](https://github.com/seslezak/UCLAx-Data-Science/blob/master/DRAFT%20Mongo%20Instagram%20Geo.pdf)
 
-[Presentation by Nicolas, Asutosh, and Steven](https://github.com/seslezak/UCLAx-Data-Science/blob/master/DRAFT%20Mongo%20Instagram%20Geo.pdf)
+
 
 # B. How to generate the pixel map : 
 
