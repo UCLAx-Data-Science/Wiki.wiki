@@ -1,0 +1,1 @@
+Based on the findings of class it was determined that Twitter 
