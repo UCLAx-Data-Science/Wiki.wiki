@@ -11,24 +11,24 @@ The presentation we developed can be accessed through the link below.  Feel free
 How to generate the pixel map : 
 
 # 1. Load required packages
-````
+```
 import pandas as pd
 from pymongo import MongoClient
 import random
 ```
 # 2. Connect to the Mongo collection
-````
+```
 mongo_client = MongoClient('this-mongo.cc', 27016)
 database_reference = mongo_client.twitter
 collection_reference = database_reference.instructor_test_group
 ```
 
 # 3. Pull the data
-````
+```
 cur = collection_reference.find(non_null_geo, just_the_geo)
 geo_list = list(cur)
 ```
-````
+```
 geo_list_clean = []
 for x in geo_list:
     x = { 'lat' : x['geo']['coordinates'][0],
