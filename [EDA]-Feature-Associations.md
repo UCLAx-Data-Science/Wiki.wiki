@@ -2,7 +2,7 @@
 1. Univariate
     1. Histogram
 1. Bivariate
-    1. Correlation and scatter plots for quantitative-vs-quantitative pairs  
+    1. Correlation and scatter plots (pairs) for quantitative-vs-quantitative pairs  
     1. Boxplot and barcode plots for quantitative-vs-categorical pairs
 
 ## Correlation and Redundancy
