@@ -35,3 +35,4 @@ Welcome to the UCLA_data_science_W_2018 wiki!
 6. [Analyse Tweeter Data](https://github.com/SangeethaThai/CSX_450_3_Presentation/blob/master/User_tweets.ipynb)
      - [Filtering Tweets By Location](Filtering-Tweets-by-Location)
      - [Finding the most favorite tweet](Finding-the-most-favorite-tweet)
+     - [Verified Users](Verified-Users)
