@@ -36,3 +36,4 @@ Welcome to the UCLA_data_science_W_2018 wiki!
      - [Filtering Tweets By Location](Filtering-Tweets-by-Location)
      - [Finding the most favorite tweet](Finding-the-most-favorite-tweet)
      - [Verified Users](Verified-Users)
+     - [Type of Device](Type-of-Device)
