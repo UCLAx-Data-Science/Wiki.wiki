@@ -2,11 +2,11 @@ Welcome to the UCLA_data_science_W_2018 wiki!
 
 
 
-
 ### Index
 
-1. How to:
+1. How to
      - [How to add wiki content](add-to-wiki) 
+     - [How to Bash](Useful-commands-working-with-GitBash)
 
 1. [Data Science Playground](Data-Science-Playground)
 
