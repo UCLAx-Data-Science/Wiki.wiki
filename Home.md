@@ -44,3 +44,8 @@ Welcome to the UCLA_data_science_W_2018 wiki!
      - [Verified Users](Verified-Users)
      - [Type of Device](Type-of-Device)
      - [Using MongoDB for GeoMapping](Using-MongoDB-for-GeoMapping)
+
+7. Big Data
+     - DAG
+     - MongoDB
+
