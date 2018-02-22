@@ -32,7 +32,7 @@
 
 ```git push``` - push changes
 
-```git pull upstream master``` - pull changes from the master
+```git pull upstream master``` - pull changes from the master git repository
 
 ```tree``` - directory tree
 
