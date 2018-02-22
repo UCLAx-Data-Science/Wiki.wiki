@@ -22,6 +22,6 @@ Welcome to the UCLA_data_science_W_2018 wiki!
 5. Distributions
 6. Linear Algebra
 6. Hypothesis Testing
-7. Scaling and Normalizing
+7. [Data Pre-processing](Data-Preprocessing)
 5. Setting Up a Docker File (Twitter Streamer)
 6. [Analyse Tweeter Data](https://github.com/SangeethaThai/CSX_450_3_Presentation/blob/master/User_tweets.ipynb)
