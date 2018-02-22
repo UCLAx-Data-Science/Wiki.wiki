@@ -5,7 +5,9 @@ Welcome to the UCLA_data_science_W_2018 wiki!
 
 ### Index
 
-1. [How to add wiki content](add-to-wiki) 
+1. How to:
+   [How to add wiki content](add-to-wiki) 
+
 1. [Data Science Playground](Data-Science-Playground)
 
 3. Programming
