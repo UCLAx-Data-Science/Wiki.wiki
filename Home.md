@@ -22,6 +22,8 @@ Welcome to the UCLA_data_science_W_2018 wiki!
       - Distributions
       - Linear Algebra
       - [Hypothesis Testing](Stats-Tests)
+      - [Variance-Inflation-Factor](Variance-Inflation-Factor)
+      - Redundancy
 
 5. [Data Pre-processing](Data-Preprocessing)
 
