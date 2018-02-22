@@ -8,7 +8,7 @@ Welcome to the UCLA_data_science_W_2018 wiki!
 1. [How to add wiki content](add-to-wiki) 
 1. [Data Science Playground](Data-Science-Playground)
 
-3. Programming:
+3. Programming
      -[Python Data Types and R Data Types](Python-Data-Types-and-R-Data-Types)
      -[Programming Fundamentals](Programming-Fundamentals)
      -Python Libraries and R Libraries
@@ -19,7 +19,7 @@ Welcome to the UCLA_data_science_W_2018 wiki!
       - Linear Algebra
       - [Hypothesis Testing](Stats-Tests)
 
-5.[Data Pre-processing](Data-Preprocessing)
+5. [Data Pre-processing](Data-Preprocessing)
 
 2. [Types of Data Science Problems](Types-of-Data-Science-Problems) 
    - Regression
