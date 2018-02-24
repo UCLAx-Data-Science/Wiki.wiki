@@ -1,5 +1,5 @@
-## How to Setup Domain Name & Password for Jupyter
-
+## How to Setup Domain Name & Password for Jupyter 
+(Nicolas showed me how to do it)
 ##### If we only did what is outlined in How to Set Up an AWS Instance, Docker, and Jupyter, recall that we need the IPv4 address of our instance and our Jupyter notebook's token to access our notebook. IP addresses and tokens are not memorable. Most people have to look up their addresses and tokens. However, we do not need our IP address and token if we associate our IP address with a domain name and setup a password. 
 
 ![browser showing domain name in address bar and request for password](https://github.com/vduong314159/How_to_Setup_AWS_Instance_Docker_and_Jupyter/blob/master/src/jupyter_domain_pw.png)
