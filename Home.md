@@ -46,7 +46,10 @@ Welcome to the UCLA_data_science_W_2018 wiki!
      - [Type of Device](Type-of-Device)
      - [Using MongoDB for GeoMapping](Using-MongoDB-for-GeoMapping)
 
-7. Big Data
-     - DAG
-     - MongoDB
+7. Data Storage
+     - RDBMS Vs NOSQL Vs Key-value-cache-store
+          - DAG
+          - Hadoop
+          - REDIS (splat, double splat)
+          - MongoDB
 
