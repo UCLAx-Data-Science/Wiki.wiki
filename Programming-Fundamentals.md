@@ -1,24 +1,23 @@
 Programming Fundamentals
 
-1. Data Types
-	Int
-	Floats
-	Strings
-	Bool
-	None (nul)
-	Nan (not a number)
+1. Data Types and Data Collections
 
-	Key-value pairs
-	{'a':1, 'b':"foo.txt" } R has lists Python has Dictionaires
+Primitive Data Types (Basic)
+	- Int
+	- Floats
+	- Strings
+	- Bool
+	- None (nul)
+	- Nan (not a number)
 
-	Vectors & Datatypes
-
-Collections
-	Data frame 
-	dictionaries 
-	can have multiple elements 
-
-2. Functions
+Collections (An efficient way to work with a group of primitive data types or key-value-pairs)
+	- Data frame 
+	- dictionaries 
+        - vectors
+        - lists
+        - json / xml
+	 
+2. Functions (Reusable code)
 	functions 
 	my_f <- function (){
 	#stuff
@@ -26,7 +25,12 @@ Collections
 
 3. Operators
 	+,-,/,*,%,**,&, | is !
-4. For Loops 
+
+4. Loops 
+       There are times when we want to use loops like for, while-do
+       It's always better to work with collections and collection functions when possible and avoid loops, because collection functions internally use loops but are more efficiently written.
+
+break and continue can be used in loops to make exception cases within loops.
 
 5. If-else
 	python {elif}
@@ -36,10 +40,12 @@ Collections
 		do that
 	else if (s.else is this)
 		do that
-
-6. Libraries
+        
+6. Libraries (Classes)
 	library (repr)
 		import numpy as np
+        Two kinds of classes : Inbuilt and public
+        Class : A group of related functions
 
 7. Objects
 	vv
