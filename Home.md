@@ -8,6 +8,7 @@ Welcome to the UCLA_data_science_W_2018 wiki!
      - [How to add wiki content](add-to-wiki) 
      - [How to Bash](Useful-commands-working-with-GitBash)
      - [How to pull and push the notebook from and to the github](pull-and-push-the-notebook-from-and-to-the-github)
+     - How to structure a problem statement
 
 1. [Data Science Playground](Data-Science-Playground)
 
