@@ -14,6 +14,8 @@ import matplotlib.pyplot as plt
 
 import seaborn as sns
 
+Seaborn and matplotlib work well together though they are both plotting
+
 ***Fancy plotting***
 
 !pip install plotly
@@ -27,3 +29,4 @@ import cufflinks as cf
 ***Machine Learning***
 
 from sklearn.preprocessing import Imputer
+from sklearn.linear_model import logistic regression(scikit learn)
