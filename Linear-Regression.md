@@ -1,6 +1,6 @@
 Linear Regression:
 
-F = \beta 0 + \beta 1 X1 
+F = \beta 0 + \beta1 X1 + ....
 
 Reason why linear regression can't be converted to classification
 Because the fitting function is internally calculus/derivative which won't return a splitting value that is continuous.
