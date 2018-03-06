@@ -22,3 +22,17 @@ g = 1/ (1+e^-(\beta0 + \beta1 X1 + ....)
 If you had 4 classes you would have 4 such equations
 
 The probabilities of the classes will add to 1.
+
+The internals of regression:
+
+Cost Function / Gradient Descent
+The fit algorithm basically tries different coefficients and looks at the error rate.
+If we plotted all the error rates for the different co-efficients we'd get a parabola, and the fit algorithm tries to find the global optima.
+
+In some other models, there could be more than one local optima, so in those cases we optimize using step size and velocity after reaching the first optima.
+
+Log likelihood is another way to do this , which is the Bayesian way to do it.
+
+The other way to work with this is calculus, which might not be so fast, but has it's advantages.
+
+Other topics to delve into to learn further is : perceptron, stochastic gradient descent, back propogation
