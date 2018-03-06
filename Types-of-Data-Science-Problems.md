@@ -12,3 +12,10 @@ Supervised Learning:
 Unsupervised Learning:
      When we do not know the labels from our dataset. 
      Ex: We are working on a military assignment where the variables are secret, but we have to find a relation and report our findings.
+
+Three(4?) Base Classes of Models (Supervised)
+
+1) Linear Model          (Support Vector Machine, Neural Network, Logistic Regression, Linear Regression )
+2) Instance Based Model  (K Nearest Neighbour)
+3) Tree-based Model      (Random Forrest, Decision Tree, XG Boost(any boost))
+4) Bayesian Model
