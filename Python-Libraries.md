@@ -30,3 +30,10 @@ import cufflinks as cf
 
 from sklearn.preprocessing import Imputer
 from sklearn.linear_model import logistic regression(scikit learn)
+
+***Preprocessing***
+Label Encoder
+Scikit learn requires numbers
+You label encode your target, not your features. For features, you should one-hot encode
+
+Diff between dummy variables and label encoding is 'it doesn't create the columns'
