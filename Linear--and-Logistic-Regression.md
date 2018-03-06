@@ -36,3 +36,5 @@ Log likelihood is another way to do this , which is the Bayesian way to do it.
 The other way to work with this is calculus, which might not be so fast, but has it's advantages.
 
 Other topics to delve into to learn further is : perceptron, stochastic gradient descent, back propogation
+
+What's a greedy way of doing this?
