@@ -21,5 +21,4 @@ g = 1/ (1+e^-(\beta0 + \beta1 X1 + ....)
 
 If you had 4 classes you would have 4 such equations
 
-
-
+The probabilities of the classes will add to 1.
