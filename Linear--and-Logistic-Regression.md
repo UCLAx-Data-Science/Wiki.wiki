@@ -27,7 +27,7 @@ The internals of regression:
 
 Cost Function / Gradient Descent
 The fit algorithm basically tries different coefficients and looks at the error rate.
-If we plotted all the error rates for the different co-efficients we'd get a parabola, and the fit algorithm tries to find the global optima.
+If we plotted all the error rates for the different co-efficients we'd get a parabola, and the fit algorithm tries to find the global optima or the lowest point or the equation that gives the least error rate.
 
 In some other models, there could be more than one local optima, so in those cases we optimize using step size and velocity after reaching the first optima.
 
