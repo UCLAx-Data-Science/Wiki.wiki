@@ -8,5 +8,5 @@
 | matrix | np.array   |      |
 |dataFrame    | pd.DataFrame     |     |
 |table    | N/A     |     |
-|   | pandas Series      | vector with names     |
+|   | pandas Series      | vector with names    |
 
