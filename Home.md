@@ -14,7 +14,7 @@ Welcome to the UCLA_data_science_W_2018 wiki!
 
 3. Programming
      - [Programming Fundamentals](Programming-Fundamentals)
-     - [Python Data Types and R Data Types](Python-Data-Types-and-R-Data-Types)
+     - [Python Data Types and R Data Types](Python-Collections-and-R-Collections)
      - [Python Libraries and R Libraries](Python-Libraries)
 
 4. Statistics 
