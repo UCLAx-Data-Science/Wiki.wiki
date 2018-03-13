@@ -16,6 +16,7 @@ Welcome to the UCLA_data_science_W_2018 wiki!
      - [Programming Fundamentals](Programming-Fundamentals)
      - [Python Data Types and R Data Types](Python-Collections-and-R-Collections)
      - [Python Libraries and R Libraries](Python-Libraries)
+     - Decorator
 
 4. Statistics 
       - Nominal, Ordinal and Interval Variables.
