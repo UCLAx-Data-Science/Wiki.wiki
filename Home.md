@@ -63,4 +63,5 @@ Welcome to the UCLA_data_science_W_2018 wiki!
           - MongoDB
 8. Process
      - [Luigi Tool](https://github.com/spotify/luigi)
+     - Jupyter tricks : shift tb, shift tb tb, shift tb tb tb
 
