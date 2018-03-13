@@ -13,3 +13,9 @@ The model has to store the support vectors, or the vector of values at the margi
 kernel = 'linear' logistic
           'poly'  circle
            'rbf' radio basis functions (use as default (the best) - local probability . local gaussian with a margin.)
+
+SVM 
+Here's your weight - c
+All your weights when you sum up should be less than c
+
+Giving it some budget(wiggle room) for it to go outside a margin
