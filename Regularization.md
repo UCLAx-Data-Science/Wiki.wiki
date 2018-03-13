@@ -1,8 +1,8 @@
 SVM 
-Assume weight is c
-All your weights when you sum up should be less than c
+  Assume weight is c
+  All your weights when you sum up should be less than c
 
-Giving it some budget for it to go outside a margin
+  Giving it some budget for it to go outside a margin
 
 Regression:
 The error function is a quadratic or the parabolic bowl.
