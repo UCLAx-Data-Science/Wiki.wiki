@@ -41,7 +41,7 @@ Welcome to the UCLA_data_science_W_2018 wiki!
    - [SVM](SVM)
    - [Principal Component Analysis](Principal-Component-Analysis)
    - NLP
-   - [Decision Tree](Decision Tree)
+   - [Decision Tree](Decision-Tree) 
    - Other
        - Bayes
        - Reinforcement Learning
