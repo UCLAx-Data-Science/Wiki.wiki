@@ -31,7 +31,7 @@ Welcome to the UCLA_data_science_W_2018 wiki!
 2. [Types of Data Science Problems](Types-of-Data-Science-Problems) 
    - Predictor Vs Transformer
    - [Regression](Linear--and-Logistic-Regression)
-          -- Linear Regression
+          -- Linear Regression (Use Lasso or Ridge instead)
           -- Logistic Regression
 
    - Classification
@@ -40,6 +40,10 @@ Welcome to the UCLA_data_science_W_2018 wiki!
    - [SVM](SVM)
    - [Principal Component Analysis](Principal-Component-Analysis)
    - NLP
+   - Other
+       - Bayes
+       - Reinforcement Learning
+       - 
 
 5. Setting Up a Docker File (Twitter Streamer)
 
