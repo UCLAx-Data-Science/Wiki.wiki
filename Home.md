@@ -34,7 +34,7 @@ Welcome to the UCLA_data_science_W_2018 wiki!
           -- Logistic Regression
    - Classification
    - Clustering
-   - KNN
+   - [KNN](KNN)
    - SVM
    - [Principal Component Analysis](Principal-Component-Analysis)
    - NLP
