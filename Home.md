@@ -25,7 +25,6 @@ Welcome to the UCLA_data_science_W_2018 wiki!
       - [Variance-Inflation-Factor](Variance-Inflation-Factor)
       - Redundancy
       - [Regularization](Regularization)
-      - Penalty (l1 and l2)
 
 5. [Data Pre-processing](Data-Preprocessing)
 
