@@ -24,6 +24,7 @@ Welcome to the UCLA_data_science_W_2018 wiki!
       - [Hypothesis Testing](Stats-Tests)
       - [Variance-Inflation-Factor](Variance-Inflation-Factor)
       - Redundancy
+      - [Regularization](Regularization)
 
 5. [Data Pre-processing](Data-Preprocessing)
 
