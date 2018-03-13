@@ -29,13 +29,14 @@ Welcome to the UCLA_data_science_W_2018 wiki!
 
 2. [Types of Data Science Problems](Types-of-Data-Science-Problems) 
    - Predictor Vs Transformer
-   - Regression
+   - [Regression](Linear--and-Logistic-Regression)
           -- Linear Regression
           -- Logistic Regression
+
    - Classification
    - Clustering
    - [KNN](KNN)
-   - SVM
+   - [SVM](SVM)
    - [Principal Component Analysis](Principal-Component-Analysis)
    - NLP
 
