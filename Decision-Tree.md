@@ -9,3 +9,5 @@
 # XG Boost (External to scikit learn)
 
 There's both classifier and regressor
+
+The only one here that don't need scaling
