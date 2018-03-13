@@ -21,3 +21,5 @@ Shrinkage makes the Beta smaller.
 Lasso has additional effect by making some of your features 0.
 
 Elastic net is a mix of lasso and ridge.
+
+2018-W-450-4/06-hyper-parameter-tuning/ipynb/01-Logistic-Regression-Tuning.ipynb
