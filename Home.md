@@ -67,4 +67,5 @@ Welcome to the UCLA_data_science_W_2018 wiki!
      - [Luigi Tool](https://github.com/spotify/luigi)
      - Jupyter tricks : shift tb, shift tb tb, shift tb tb tb inside a function
      - Decorator
-
+     - Using verbose in a python function
+     - tqdm
