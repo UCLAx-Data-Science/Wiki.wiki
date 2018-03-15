@@ -46,6 +46,7 @@ Welcome to the UCLA_data_science_W_2018 wiki!
        - Bayes
        - Reinforcement Learning
        - [Bias Variance Tradeoff](Bias-Variance-Tradeoff)
+       - [Optimization using GridSearchCV]
 
 5. Setting Up a Docker File (Twitter Streamer)
 
