@@ -30,7 +30,7 @@ Welcome to the UCLA_data_science_W_2018 wiki!
 5. [Data Pre-processing](Data-Preprocessing)
 
 2. [Types of Data Science Problems](Types-of-Data-Science-Problems) 
-   - Predictor Vs Transformer
+   - [Predictor Vs Transformer](PredictorVsTransformer)
    - [Regression](Linear--and-Logistic-Regression)
           -- Linear Regression (Use Lasso or Ridge instead)
           -- Logistic Regression
