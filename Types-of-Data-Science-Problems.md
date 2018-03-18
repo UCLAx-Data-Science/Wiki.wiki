@@ -17,5 +17,5 @@ Three(4?) Base Classes of Models (Supervised)
 4) Bayesian Model
 
 **Unsupervised Learning**:
-     When we do not know the labels from our dataset. 
+     When we do not know the labels from our dataset. Sometimes, even if we have labels we could do some unsupervised learning before moving on to supervised learning.
      Ex: We are working on a military assignment where the variables are secret, but we have to find a relation and report our findings.
