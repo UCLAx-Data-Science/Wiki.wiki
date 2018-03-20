@@ -70,3 +70,11 @@ Welcome to the UCLA_data_science_W_2018 wiki!
      - Decorator
      - Using verbose in a python function
      - tqdm
+     - Copying multiple cells and pasting in Jupyter:
+           Check the cell you want to copy where it turns blue(outside), not green(inside)
+           shift down arrow
+           press c
+           get to where you wanna paste. make sure its blue
+           press v
+      
+        
