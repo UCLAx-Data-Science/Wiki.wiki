@@ -47,6 +47,7 @@ Welcome to the UCLA_data_science_W_2018 wiki!
        - Reinforcement Learning
        - [Bias Variance Tradeoff](Bias-Variance-Tradeoff)
        - [Optimization using GridSearchCV](Optimization-using-GridSearchCV)
+       - [Deep Learning](Deep-Learning)
 
 5. Setting Up a Docker File (Twitter Streamer)
 
