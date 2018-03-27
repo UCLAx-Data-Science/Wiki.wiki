@@ -149,17 +149,20 @@ With a Windows OS however, Docker needs to first install a Debian version of the
 
 Downloading install script from docker and piping to shell
 ```
-Curl -sSL https://get.docker.com | sh
+curl -sSL https://get.docker.com | sh
 ```
 There are some security questions raised while doing this, but we are comfortable doing this
 
-Sudo usermod -aG docker ubuntu
+```
+sudo usermod -aG docker ubuntu
+```
 
 Ctrl D - same as exit
 
 Reconnect/SSH to AWS
+
 ```
-Docker -v
+docker -v
 ```
 
 ## Obtaining the correct Docker image for Jupyter
@@ -167,12 +170,15 @@ The Jupyter community is a mix of people from industry, Continnum Analytics and 
 
 [Using Docker Compose](https://towardsdatascience.com/jupyter-data-science-stack-docker-in-under-15-minutes-19d8f822bd45)
 This link shows a way to put all the commands below in one file to run. But in order to understand , and tweak as needed, we will run the commands one by one.
+
 ```
-Docker pull jupyter/datascience-notebook
+docker pull jupyter/datascience-notebook
 ```
+
 ## Running the correct Docker image as a container
+
 ```
-Docker run -v /home/ubuntu:/home/jovyan -p 80:8888 -d jupyter/datascience-notebook
+docker run -v /home/ubuntu:/home/jovyan -p 80:8888 -d jupyter/datascience-notebook
 ```
 -d means run in the background
 
@@ -182,22 +188,25 @@ Docker run -v /home/ubuntu:/home/jovyan -p 80:8888 -d jupyter/datascience-notebo
 
 Usually this is 8888:8888, but when in restricted networks that don't allow certain ports to be used, we work with what we have
 This gives you a container ID which is used to refer it in any further commands on the container
+
 ```
-Docker exec 304e jupyter notebook list
+docker exec 304e jupyter notebook list
 ```
+
 304e - first four letters of the container ID - executing Jupyter notebook on the container.
 
 ## Some other Docker Commands
+
 ```
-ps
-images
-tags
-logs
-stop
-rm 
-stats
-prune
-scp
+docker ps
+docker images
+docker tags
+docker logs
+docker stop
+docker rm 
+docker stats
+docker system prune
+docker scp
 ```
 
 Docker Hub : Git Hub is for code, Docker hub is for docker images
@@ -224,5 +233,4 @@ Schema: ![Alt](https://github.com/Ananyeah/DataScience-Setting-up-your-playgroun
 A detailed budget of the costs of running a Jupyter Data Science Notebook Server for three months using at least three different kinds of EC 2 instances.
 
 BUDGET: ![ALT](https://github.com/Ananyeah/DataScience-Setting-up-your-playground/blob/master/Screen%20Shot%202018-01-14%20at%205.20.36%20PM.png/ "TITLE")
-
 
